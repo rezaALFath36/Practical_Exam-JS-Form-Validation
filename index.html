@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>REGISTRATION FORM</title>
+</head>
+<body>
+    <h1>REGISTRATION FORM</h1>
+    <form id = "registrationForm">
+
+        <p>
+            <Label for="fullName">Full Name</Label><br>
+            <input type = "text" id = "fullName" name = "fullName" placeholder="Enter your full name!"><br>
+        </p>
+
+        <p>
+            <Label for = "BirthDate">Birth Date</Label><br>
+            <input type = "date" id = "BirthDate" name = "BirthDate">
+        </p>
+
+        <p>
+            <Label for = "Gender" id = "Gender">Gender</Label><br>
+            <input type = "radio" id = "male" name = "Gender" value = "Male"> Male
+            <input type = "radio" id = "female" name = "Gender" value = "Female"> Female
+        </p>
+
+         <p>
+            <Label for = "Religion">Religion</Label><br>
+            <select id = "Religion" name = "Religion">
+                <option value = "">--Select Religion--</option>
+                <option value = "Christianity">Christianity</option>
+                <option value = "Islam">Islam</option>
+                <option value = "Hindu">Hindu</option>
+                <option value = "Budha">Budha</option>
+                <option value = "Khonghucu">Khonghucu</option>
+                <option value = "Other">Other</option>
+                <option value = "Don't want to answer">Don't want to answer</option>
+                </select>
+        </p>
+
+        <p>
+            <Label for = "information" id = "information">How did you get information about SMK Telkom Malang?</Label><br>
+            <input type ="checkbox" id = "Brochure" name = "information" value = "Brochure"> Brochure<br>
+            <input type ="checkbox" id = "Newspaper" name = "information" value = "Newspaper"> Newspaper<br>
+            <input type ="checkbox" id = "Banner" name = "information" value = "Banner"> Banner<br>
+            <input type ="checkbox" id = "Website" name = "information" value = "Website"> Website<br>
+            <input type ="checkbox" id = "Friend" name = "information" value = "Friend"> Friend
+        </p>
+
+        <p>
+            <button type = "submit">Submit</button>
+            <button type = "reset">Cancel</button>
+        </p>
+
+        <p id = "result"></p>
+        <p id = "summary"></p>
+        
+
+
+
+    </form>
+
+    <script src = "script.js"></script>
+</body>
+</html>
